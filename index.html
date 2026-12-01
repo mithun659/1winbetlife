@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>मेरी पहली वेबसाइट</title>
+    <title>My Gaming & Sports Hub</title>
     <style>
         * {
             margin: 0;
@@ -12,91 +12,161 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
         body {
-            background-color: #f4f7f6;
-            color: #333;
+            background-color: #090f1e;
+            color: #ffffff;
             line-height: 1.6;
         }
+        /* नेविगेशन बार */
         header {
-            background: linear-gradient(135deg, #2563eb, #1e40af);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 20px;
+            background-color: #0d152a;
         }
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 0.5px;
         }
-        header p {
-            font-size: 1.1rem;
-            opacity: 0.9;
+        .logo span {
+            color: #1c92ff;
         }
+        .menu-icon {
+            font-size: 24px;
+            cursor: pointer;
+            color: #ffffff;
+        }
+        /* मुख्य कंटेंट कंटेनर */
         .container {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 0 20px;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
         }
-        .card {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-        }
-        .card h2 {
-            color: #1e40af;
-            margin-bottom: 10px;
+        /* ऊपर के दो बटन */
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 28px;
         }
         .btn {
-            display: inline-block;
-            background: #2563eb;
-            color: white;
-            padding: 10px 20px;
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            text-align: center;
             text-decoration: none;
-            border-radius: 5px;
-            margin-top: 15px;
-            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
         }
-        .btn:hover {
-            background: #1d4ed8;
+        .btn:active {
+            transform: scale(0.97);
+        }
+        .btn-blue {
+            background: linear-gradient(90deg, #1c92ff, #0066cc);
+            color: #ffffff;
+        }
+        .btn-green {
+            background: linear-gradient(90deg, #8ce600, #66cc00);
+            color: #090f1e;
+        }
+        /* हेडिंग और विवरण */
+        .accent-line {
+            width: 55px;
+            height: 4px;
+            background-color: #1c92ff;
+            border-radius: 2px;
+            margin-bottom: 14px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.25;
+            margin-bottom: 16px;
+            font-weight: 800;
+        }
+        .description {
+            color: #b0b8c9;
+            font-size: 15px;
+            margin-bottom: 28px;
+        }
+        /* ग्रेडिएंट फीचर कार्ड */
+        .promo-card {
+            background: linear-gradient(180deg, #252b3b 0%, #121829 100%);
+            border: 1px solid #2e374d;
+            border-radius: 20px;
+            padding: 32px 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+        .promo-card h2 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+        .highlight-text {
+            font-size: 30px;
+            font-weight: 800;
+            color: #8ce600;
+            margin-bottom: 14px;
+        }
+        .promo-card p {
+            color: #cbd5e1;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+        .btn-card {
+            display: inline-block;
+            width: 85%;
+            padding: 15px;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #8ce600, #66cc00);
+            color: #090f1e;
+            font-size: 17px;
+            font-weight: 800;
+            text-decoration: none;
         }
         footer {
             text-align: center;
-            padding: 20px;
-            background: #1f2937;
-            color: white;
-            margin-top: 40px;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 35px;
+            padding-bottom: 20px;
         }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>welcome</h1>
-        <p>यह मेरी नई 1win.com</p>
+        <div class="logo">My<span>Site</span></div>
+        <div class="menu-icon">&#9776;</div>
     </header>
 
     <div class="container">
-        <div class="card">
-            <h2>हमारे बारे में (About)</h2>
-            <p>यहाँ आप अपने या अपने काम के बारे में जानकारी लिख सकते हैं। यह वेबसाइट मोबाइल और कंप्यूटर दोनों पर बेहतरीन दिखेगी।</p>
+        <div class="action-buttons">
+            <a href="https://infinityhealthcarestaffing.com/contact-us/ explore" class="btn btn-blue">Explore</a>
+            <a href="  https://infinityhealthcarestaffing.com/contact-us/" class="btn btn-green">Join Now</a>
         </div>
 
-        <div class="card">
-            <h2>हमारी सेवाएं / प्रोजेक्ट्स</h2>
-            <p>यहाँ आप अपने प्रोजेक्ट्स, ब्लॉग या बिज़नेस की डिटेल्स जोड़ सकते हैं।</p>
-            <a href="#contact" class="btn">संपर्क करें</a>
+        <div class="accent-line"></div>
+        <h1>अपनी वेबसाइट की मुख्य हेडिंग यहाँ लिखें</h1>
+        <p class="description">
+            यहाँ आप अपने प्लेटफॉर्म, ब्लॉग, गेमिंग कम्युनिटी या प्रोजेक्ट के बारे में पूरी जानकारी लिख सकते हैं। यह डिज़ाइन मोबाइल स्क्रीन के लिए पूरी तरह अनुकूलित है।
+        </p>
+
+        <div class="promo-card">
+            <h2>विशेष अपडेट</h2>
+            <div class="highlight-text">100% फ्री एक्सेस</div>
+            <p>नवीनतम जानकारी, गाइड और अपडेट्स पाने के लिए नीचे दिए गए बटन पर क्लिक करें।</p>
+            <a href="#action" class="btn-card">अभी शुरू करें</a>
         </div>
 
-        <div class="card" id="contact">
-            <h2>संपर्क (8808403758)</h2>
-            <p>ईमेल: joukeshkumar3421@gmail.com</p>
-            <p>स्थान: भारत</p>
-        </div>
+        <footer>
+            &copy; 2026 MySite. सर्वाधिकार सुरक्षित।
+        </footer>
     </div>
-
-    <footer>
-        <p>&copy; 2026 मेरी वेबसाइट | सर्वाधिकार सुरक्षित</p>
-    </footer>
 
 </body>
 </html>
