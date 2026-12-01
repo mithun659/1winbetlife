@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मेरी पहली वेबसाइट</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .card h2 {
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1f2937;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>स्वागत है!</h1>
+        <p>यह मेरी नई और पहली लाइव वेबसाइट है</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>हमारे बारे में (About)</h2>
+            <p>यहाँ आप अपने या अपने काम के बारे में जानकारी लिख सकते हैं। यह वेबसाइट मोबाइल और कंप्यूटर दोनों पर बेहतरीन दिखेगी।</p>
+        </div>
+
+        <div class="card">
+            <h2>हमारी सेवाएं / प्रोजेक्ट्स</h2>
+            <p>यहाँ आप अपने प्रोजेक्ट्स, ब्लॉग या बिज़नेस की डिटेल्स जोड़ सकते हैं।</p>
+            <a href="#contact" class="btn">संपर्क करें</a>
+        </div>
+
+        <div class="card" id="contact">
+            <h2>संपर्क (Contact)</h2>
+            <p>ईमेल: example@email.com</p>
+            <p>स्थान: भारत</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 मेरी वेबसाइट | सर्वाधिकार सुरक्षित</p>
+    </footer>
+
+</body>
+</html>
